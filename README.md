@@ -1,10 +1,10 @@
 <a id="project-overview-added"></a>
 
-[프로젝트 안내](#project-overview-added) · [기존 README 전체 내용](#original-readme-preserved)
-
-# Git & GitHub Playground
+# Git·GitHub 연습장
 
 **텍스트 파일을 수정하며 Git과 GitHub의 기본 작업을 연습한 개인 실습 저장소입니다.**
+
+[상세 실습 기록](#original-readme-preserved)
 
 ## 저장소 구성
 
