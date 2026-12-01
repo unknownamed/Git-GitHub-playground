@@ -1,10 +1,8 @@
-<a id="project-overview-added"></a>
-
 # Git·GitHub 연습장
 
 **텍스트 파일을 수정하며 Git과 GitHub의 기본 작업을 연습한 개인 실습 저장소입니다.**
 
-[상세 실습 기록](#original-readme-preserved)
+[커밋 이력 보기](https://github.com/unknownamed/Git-GitHub-playground/commits/master/)
 
 ## 저장소 구성
 
@@ -28,11 +26,3 @@ git show <커밋ID>
 
 - [명령어별 실습 기록](https://github.com/unknownamed/Git-practice)
 - [Git·GitHub 빠른 참고 가이드](https://github.com/unknownamed/Git-GitHub-Quick-Reference-Guide)
-
----
-
-<a id="original-readme-preserved"></a>
-
-## 기존 README 전체 내용
-
-ddfsdfsa
